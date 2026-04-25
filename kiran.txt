@@ -1,0 +1,4 @@
+hi my name is kiran
+
+this is a sample text file created to demonstrate how to use git, commit changes and view commit history.
+
